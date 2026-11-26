@@ -1,0 +1,45 @@
+
+> hotel-management-system@1.0.0 dev
+> node scripts/dev.js
+
+[dev] Starting Hotel Management System...
+[db] MySQL is not running. Trying to start it...
+==> Successfully started `mysql` (label: sh.brew.mysql)
+[db] MySQL is running
+
+==============================================
+ Hotel Management System is starting
+ Backend  : http://localhost:5000
+ Frontend : http://localhost:3000
+ Login    : admin / admin123
+ Press Ctrl+C to stop backend and frontend.
+==============================================
+[frontend] 
+[frontend] > hotel-management-frontend@1.0.0 start
+[frontend] > react-scripts start
+[frontend] 
+[backend] 
+[backend] > hotel-management-backend@1.0.0 start
+[backend] > node server.js
+[backend] 
+[backend] Hotel Management API running on http://localhost:5000
+[frontend] (node:8637) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[frontend] (Use `node --trace-deprecation ...` to show where the warning was created)
+[frontend] (node:8637) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[frontend] Starting the development server...
+[frontend] 
+[frontend] Compiled successfully!
+[frontend] 
+[frontend] You can now view hotel-management-frontend in the browser.
+[frontend] 
+[frontend]   Local:            http://localhost:3000
+[frontend]   On Your Network:  http://10.135.178.53:3000
+[frontend] 
+[frontend] Note that the development build is not optimized.
+[frontend] To create a production build, use npm run build.
+[frontend] 
+[frontend] webpack compiled successfully
+[backend] stopped with exit code null
+
+[dev] Stopping backend and frontend...
+[frontend] stopped with exit code null
